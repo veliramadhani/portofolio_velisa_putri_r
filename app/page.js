@@ -200,55 +200,14 @@ export default function Home() {
                   </div>
                 </div>
 
-              ) : idx === 2 ? (
-                /* Veliluxe Beauty: iMac rose gold + dekorasi lucu + info kanan */
-                <div className="velilux-body">
-                  {/* KIRI: background dekoratif + iMac rose gold */}
-                  <div className="velilux-imac-wrap">
-                    {/* Elemen dekorasi floating */}
-                    <span className="vlx-deco vlx-deco-1">✦</span>
-                    <span className="vlx-deco vlx-deco-2">✿</span>
-                    <span className="vlx-deco vlx-deco-3">♡</span>
-                    <span className="vlx-deco vlx-deco-4">✦</span>
-                    <span className="vlx-deco vlx-deco-5">✿</span>
-
-                    {/* iMac rose gold */}
-                    <div className="velilux-imac">
-                      {/* Screen/lid */}
-                      <div className="velilux-imac-screen">
-                        <div className="velilux-imac-cam-bar">
-                          <span className="velilux-imac-cam" />
-                        </div>
-                        <div
-                          className="velilux-imac-display"
-                          style={{ backgroundImage: p.images?.[0] ? `url('${p.images[0]}')` : "none" }}
-                        />
-                      </div>
-                      {/* iMac thick chin */}
-                      <div className="velilux-imac-chin" />
-                      {/* Stand */}
-                      <div className="velilux-imac-neck" />
-                      <div className="velilux-imac-base" />
-                    </div>
-
-                    {/* Floating mini screenshot — Data Produk */}
-                    <div
-                      className="velilux-float-shot"
-                      style={{ backgroundImage: p.images?.[1] ? `url('${p.images[1]}')` : "none" }}
-                    />
-                  </div>
-
-                  {/* KANAN: info panel pink */}
-                  <div className="velilux-info">
-                    <p className="velilux-title">{p.title}</p>
-                    <span className="velilux-badge">Course Project</span>
-                    <ul className="velilux-features">
-                      {p.features && p.features.map((f) => (
-                        <li key={f}><span className="velilux-check">✓</span>{f}</li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+              ) : p.slug === "veliluxe-beauty" ? (
+                /* Veliluxe Beauty: full showcase cover 16:9 tanpa crop */
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    aspectRatio: "16 / 9",
+                    backgroundSize: "cover",
+                  }} />
 
               ) : idx === 3 ? (
                 /* Bengkel Pro: monitor PC dark/metalik — tema otomotif maskulin */

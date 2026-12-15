@@ -84,20 +84,10 @@ export const projects = [
     role: "Full-Stack Developer",
     demo: "https://github.com/veliramadhani/veliluxe_beauty",
     tech: ["Laravel", "MySQL", "Bootstrap 5"],
-    image: "/projects/veliluxe-dashboard.jpg",
-    images: [
-      "/projects/veliluxe-dashboard.jpg",   // Dashboard Admin — pink hero "Halo Admin Veliluxe 🌸"
-      "/projects/veliluxe-dashboard-kasir.jpg", // Dashboard Kasir
-      "/projects/veliluxe-produk.jpg",          // Data Produk Admin
-      "/projects/veliluxe-produk-kasir.jpg",    // Data Produk Kasir
-    ],
-    gallery: [
-      "/projects/veliluxe-dashboard.jpg",
-      "/projects/veliluxe-dashboard-kasir.jpg",
-      "/projects/veliluxe-produk.jpg",
-      "/projects/veliluxe-produk-kasir.jpg",
-      "/projects/veliluxe-pesanan.jpg",         // Dashboard scrolled — Pesanan Terbaru
-    ],
+    image: "/projects/veliluxe-cover.jpg",
+    detailImage: "/projects/veliluxe-detail.jpg",
+    images: ["/projects/veliluxe-cover.jpg"],
+    gallery: [],
   },
 
   // ── 4. BENGKEL PRO ───────────────────────────────────────────────────────
