@@ -126,10 +126,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="portfolio" className="section">
-        <div className="section-head center">
-          <h2>Recent Projects</h2>
-        </div>
+      <div className="portfolio-wrapper">
+        <section id="portfolio" className="section">
+          <div className="section-head center">
+            <p className="label">Featured Work</p>
+            <h2>Recent Projects</h2>
+          </div>
 
         <div className="grid projects">
           {projects.map((p, idx) => (
@@ -371,7 +373,8 @@ export default function Home() {
           <a className="btn btn-outline" href={profile.social} target="_blank" rel="noopener noreferrer">View Social Media</a>
           <a className="btn btn-outline" href={profile.larkDocs} target="_blank" rel="noopener noreferrer">Lark Docs by Me</a>
         </div>
-      </section>
+        </section>
+      </div>
 
       <section id="contact" className="section">
         <div className="cta">
