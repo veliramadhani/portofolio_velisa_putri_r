@@ -1,6 +1,4 @@
 import { projects } from "./data";
-import FloatingNav from "./components/FloatingNav";
-import ScrollReveal from "./components/ScrollReveal";
 
 const profile = {
   name: "Velisa Putri Ramadhani",
@@ -39,8 +37,13 @@ const services = [
 export default function Home() {
   return (
     <main>
-      <ScrollReveal />
-      <FloatingNav />
+      <nav className="nav">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#portfolio">portfolio</a>
+        <a href="#contact">contact</a>
+        <a href="#docs">docs by me</a>
+      </nav>
 
       <section id="home" className="hero">
         {/* Floating blobs */}
@@ -71,11 +74,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-photo-wrap">
-          <div className="hero-photo-arch">
-            <span className="hero-photo-corner hero-photo-corner-tl" aria-hidden="true" />
-            <span className="hero-photo-corner hero-photo-corner-br" aria-hidden="true" />
-            <div className="hero-photo" style={{ backgroundImage: `url('/foto-profil.jpeg')` }} />
-          </div>
+          <div className="hero-photo" style={{ backgroundImage: `url('/foto-profil.jpeg')` }} />
         </div>
       </section>
 
@@ -83,17 +82,14 @@ export default function Home() {
         <section id="services" className="section">
           <span className="svc-deco svc-deco-1">✦</span>
           <span className="svc-deco svc-deco-2">✿</span>
-          <div className="section-head" data-reveal>
+          <div className="section-head">
             <p className="label">What I Offer</p>
             <h2>My Services</h2>
           </div>
           <div className="grid">
             {services.map((s, i) => (
-              <div key={s.title} className="service" data-reveal style={{ transitionDelay: `${i * 60}ms` }}>
-                <div className="service-head">
-                  <span className="num">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="service-rule" aria-hidden="true" />
-                </div>
+              <div key={s.title} className="service">
+                <span className="num">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{s.title}</h3>
                 <p>{s.desc}</p>
               </div>
@@ -103,14 +99,14 @@ export default function Home() {
       </div>
 
       <section id="about" className="section about">
-        <div className="about-photo-wrap" data-reveal>
+        <div className="about-photo-wrap">
           <span className="about-ring" />
           <span className="about-ring about-ring-2" />
           <div className="about-photo" style={{ backgroundImage: `url('/foto-about.jpeg')` }} />
           <span className="about-spark about-spark-1">✦</span>
           <span className="about-spark about-spark-2">✿</span>
         </div>
-        <div className="about-content" data-reveal>
+        <div className="about-content">
           <p className="label">About Me</p>
           <h2>Bridging Design and Development</h2>
           <p>
@@ -132,14 +128,14 @@ export default function Home() {
 
       <div className="portfolio-wrapper">
         <section id="portfolio" className="section">
-          <div className="section-head center" data-reveal>
+          <div className="section-head center">
             <p className="label">Featured Work</p>
             <h2>Recent Projects</h2>
           </div>
 
         <div className="grid projects">
           {projects.map((p, idx) => (
-            <a key={p.slug} href={`/projects/${p.slug}`} className="project" data-reveal style={{ transitionDelay: `${idx * 60}ms` }}>
+            <a key={p.slug} href={`/projects/${p.slug}`} className="project">
               <div className="project-top">
                 <h3>{p.title}</h3>
                 <span className="arrow">↗</span>
@@ -181,8 +177,12 @@ export default function Home() {
 
               ) : p.slug === "santan-ardafa" || p.slug === "veliluxe-beauty" ? (
                 /* Full showcase cover 16:9 tanpa crop */
-                <div className="project-img project-img-showcase"
-                  style={{ backgroundImage: `url('${p.image}')` }} />
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    aspectRatio: "16 / 9",
+                    backgroundSize: "cover",
+                  }} />
 
               ) : idx === 3 ? (
                 /* Bengkel Pro: monitor PC dark/metalik — tema otomotif maskulin */
@@ -231,8 +231,12 @@ export default function Home() {
 
               ) : p.slug === "academic-hub" ? (
                 /* Academic Hub: full showcase cover 16:9 tanpa crop */
-                <div className="project-img project-img-showcase"
-                  style={{ backgroundImage: `url('${p.image}')` }} />
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    backgroundSize: "contain",
+                    backgroundColor: "#fdf4f5",
+                  }} />
 
               ) : p.slug === "santan-branding" ? (
                 /* Santan Ardafa — Branding: elegant pink mockup book */
@@ -274,8 +278,12 @@ export default function Home() {
 
               ) : p.slug === "baco" ? (
                 /* BACO: full showcase cover 16:9 tanpa crop */
-                <div className="project-img project-img-showcase"
-                  style={{ backgroundImage: `url('${p.image}')` }} />
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    backgroundSize: "contain",
+                    backgroundColor: "#0a2136",
+                  }} />
 
               ) : (
                 /* Default: thumbnail foto */
@@ -303,7 +311,7 @@ export default function Home() {
       </div>
 
       <section id="contact" className="section">
-        <div className="cta" data-reveal>
+        <div className="cta">
           <span className="cta-deco cta-deco-1">✦</span>
           <span className="cta-deco cta-deco-2">✿</span>
           <span className="cta-deco cta-deco-3">◆</span>
