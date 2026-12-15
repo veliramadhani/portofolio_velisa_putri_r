@@ -176,4 +176,34 @@ export const projects = [
       "/projects/academic-setting.jpg",
     ],
   },
+
+  // ── 6. BACO ──────────────────────────────────────────────────────────────
+  {
+    slug: "baco",
+    title: "BACO — Asisten AI Pembaca Dokumen",
+    category: "Mobile App & AI Accessibility",
+    summary: "Asisten suara berbasis AI (Zero-Login) untuk membantu tunanetra & lansia memahami dokumen layanan publik dalam Bahasa Indonesia dan Baso Minang.",
+    desc: "Aplikasi mobile asisten AI untuk lomba Hackathon CYBERTECH 2026 (subtema AI for Access and Digital Life). Membantu tunanetra dan lansia memindai dokumen fisik tanpa login, mengekstrak informasi penting (tenggat, jumlah, tindakan), membacakannya lewat suara (TTS), serta menyediakan chatbot tanya jawab suara bilingual (Indonesia & Baso Minang).",
+    features: [
+      "Foto & Pindai Dokumen (Zero-Login)",
+      "Bilingual: Indonesia & Baso Minang",
+      "Mode Kontras Tinggi & Chatbot Suara",
+    ],
+    about: [
+      "BACO (Asisten Suara untuk Memahami Dokumen Layanan Publik) adalah aplikasi mobile berbasis AI yang dikembangkan bersama tim (Mutiara, Rafa, Veli, Fikri) untuk kompetisi Hackathon CYBERTECH 2026 dengan subtema AI for Access and Digital Life.",
+      "Aplikasi ini hadir sebagai solusi atas sulitnya tunanetra dan lansia membaca surat resmi atau dokumen layanan publik (seperti dokumen BPJS, tagihan listrik, dan surat kantor desa). Dengan konsep Zero-Login (tanpa pendaftaran akun maupun kata sandi), pengguna dapat langsung memfoto dokumen secara instan dengan privasi tetap terjaga.",
+      "Alur sistem dibangun menggunakan Flutter (5 layar desain Figma, kompresi gambar 1280 px, kamera, dan Text-to-Speech) yang terhubung ke backend Python FastAPI (/analyze, /stt, /ask, /translate). Analisis dokumen ditenagai Gemini Flash-Lite dan Gemini Audio Multimodal untuk menghasilkan ringkasan JSON terstruktur, Speech-to-Text (STT), dan RAG berbasis ChromaDB agar jawaban akurat sesuai dokumen resmi.",
+      "Untuk kenyamanan lansia dengan katarak dan tunanetra, BACO dilengkapi mode kontras tinggi (kuning-hitam), perbesaran teks, dukungan penuh Bahasa Indonesia dan Baso Minang, serta fitur tanya jawab via obrolan suara dan Voice Note.",
+    ],
+    client: "Hackathon CYBERTECH 2026 (Tim: Mutiara, Rafa, Veli, Fikri)",
+    year: "2026",
+    role: "Tim Pengembang (Mobile App & UI/UX)",
+    demo: "https://github.com/mutiaraazzh2708/BACO",
+    demoLabel: "Lihat Repository GitHub ↗",
+    tech: ["Flutter", "Python", "FastAPI", "Gemini AI", "ChromaDB", "Figma"],
+    image: "/projects/baco-cover.jpg",
+    detailImage: "/projects/baco-detail.jpg",
+    images: ["/projects/baco-cover.jpg"],
+    gallery: [],
+  },
 ];

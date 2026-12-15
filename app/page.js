@@ -340,7 +340,7 @@ export default function Home() {
                   </div>
                 </div>
 
-              ) : idx === 5 ? (
+              ) : p.slug === "santan-branding" ? (
                 /* Santan Ardafa — Branding: elegant pink mockup book */
                 <div className="branding-body">
                   {/* KIRI: pink mockup book with logo, packaging, infographic */}
@@ -377,6 +377,15 @@ export default function Home() {
                     </ul>
                   </div>
                 </div>
+
+              ) : p.slug === "baco" ? (
+                /* BACO: full showcase cover 16:9 tanpa crop */
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    backgroundSize: "contain",
+                    backgroundColor: "#0a2136",
+                  }} />
 
               ) : (
                 /* Default: thumbnail foto */

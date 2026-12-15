@@ -78,7 +78,7 @@ export default async function ProjectDetail({ params }) {
           ))}
         </div>
       ) : (
-        <div className="cover" style={bg(p.image)} />
+        <div className="cover" style={bg(p.detailImage || p.image)} />
       )}
 
       <section className="detail-grid">
@@ -95,7 +95,7 @@ export default async function ProjectDetail({ params }) {
           <p><strong>Peran:</strong> {p.role}</p>
           {p.demo !== "#" && (
             <a className="demo-link" href={p.demo} target="_blank" rel="noreferrer">
-              Lihat Demo ↗
+              {p.demoLabel || "Lihat Demo ↗"}
             </a>
           )}
         </aside>
@@ -108,8 +108,8 @@ export default async function ProjectDetail({ params }) {
         ))}
       </div>
 
-      {/* Galeri hanya untuk non academic-hub */}
-      {p.slug !== "academic-hub" && (
+      {/* Galeri hanya untuk non academic-hub dan jika memiliki foto galeri */}
+      {p.slug !== "academic-hub" && p.gallery && p.gallery.length > 0 && (
         <>
           <h2 className="center-title">Galeri Proyek</h2>
           <div className="gallery">
