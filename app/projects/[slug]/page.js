@@ -15,7 +15,7 @@ export default async function ProjectDetail({ params }) {
   const prev = projects[index - 1];
   const next = projects[index + 1];
   const bg = (src) => ({
-    backgroundImage: `url('${src}'), linear-gradient(135deg, #f6e3e5, #efd2d6)`,
+    backgroundImage: `url('${src}'), linear-gradient(135deg, #f7f0e8, #e8d5c8)`,
   });
 
   return (
