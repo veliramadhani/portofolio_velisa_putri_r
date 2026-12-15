@@ -29,38 +29,7 @@ export default async function ProjectDetail({ params }) {
       </header>
 
       {/* ── Cover Section ── */}
-      {p.slug === "academic-hub" ? (
-        /* Academic Hub: kiri overview Figma stacked, kanan HP portrait individual */
-        <div className="ac-detail-cover">
-          {/* KIRI: 2 gambar overview Figma memanjang, stacked atas-bawah */}
-          <div className="ac-detail-overviews">
-            {p.overviews && p.overviews.map((src, i) => (
-              <div
-                key={i}
-                className="ac-detail-overview-img"
-                style={{ backgroundImage: `url('${src}')` }}
-              />
-            ))}
-          </div>
-
-          {/* KANAN: HP portrait individual scrollable */}
-          <div className="ac-detail-phones">
-            {p.images && p.images.map((src, i) => (
-              <div key={i} className="ac-detail-phone">
-                {/* iPhone burgundy mini frame */}
-                <div className="ac-ph-shell">
-                  <div className="ac-ph-island" />
-                  <div
-                    className="ac-ph-screen"
-                    style={{ backgroundImage: `url('${src}')` }}
-                  />
-                  <div className="ac-ph-usbc" />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      ) : p.images && p.images.length > 1 ? (
+      {p.images && p.images.length > 1 ? (
         <div className="cover-collage">
           {p.images.slice(0, 4).map((src, i) => (
             <div key={i} className="collage-device">

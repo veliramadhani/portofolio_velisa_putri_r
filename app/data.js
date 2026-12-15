@@ -152,29 +152,10 @@ export const projects = [
     role: "UI/UX Designer",
     demo: "https://www.figma.com/proto/U06L0pkWduyV2fK2a2DKxE/UAS-FIGMA-Kelompok-7?node-id=84-599&p=f&t=9eE0khyqZeoP2GeS-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A791",
     tech: ["Flutter", "Figma", "UI/UX"],
-    image: "/projects/academic-home.jpg",
-    overviews: [
-      "/projects/academic-overview-1.jpg",  // Composite: Login, Dashboard, Presensi, Presensi Done, Riwayat
-      "/projects/academic-overview-2.jpg",  // Composite: Upload Tugas, Materi, Daftar Tugas, Nilai, Setting
-    ],
-    images: [
-      "/projects/academic-home.jpg",
-      "/projects/academic-presensi.jpg",
-      "/projects/academic-upload.jpg",
-      "/projects/academic-tugas.jpg",
-      "/projects/academic-materi.jpg",
-      "/projects/academic-nilai.jpg",
-      "/projects/academic-setting.jpg",
-    ],
-    gallery: [
-      "/projects/academic-home.jpg",
-      "/projects/academic-presensi.jpg",
-      "/projects/academic-upload.jpg",
-      "/projects/academic-tugas.jpg",
-      "/projects/academic-materi.jpg",
-      "/projects/academic-nilai.jpg",
-      "/projects/academic-setting.jpg",
-    ],
+    image: "/projects/academic-cover.jpg",
+    detailImage: "/projects/academic-detail.jpg",
+    images: ["/projects/academic-cover.jpg"],
+    gallery: [],
   },
 
   // ── 6. BACO ──────────────────────────────────────────────────────────────

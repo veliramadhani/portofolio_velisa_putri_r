@@ -293,52 +293,14 @@ export default function Home() {
                   </div>
                 </div>
 
-              ) : idx === 4 ? (
-                /* Academic Hub: 2 iPhone 18 Pro Max Burgundy — pink elegant */
-                <div className="academic-body">
-                  {/* KIRI: background rose elegant + 2 iPhone */}
-                  <div className="academic-phone-wrap">
-                    {/* Bokeh lingkaran + sparkle dekorasi */}
-                    <span className="ac-bokeh ac-bokeh-1" />
-                    <span className="ac-bokeh ac-bokeh-2" />
-                    <span className="ac-bokeh ac-bokeh-3" />
-                    <span className="ac-spark ac-spark-1">✦</span>
-                    <span className="ac-spark ac-spark-2">✦</span>
-                    <span className="ac-spark ac-spark-3">✿</span>
-
-                    {/* iPhone belakang — offset, blur sedikit */}
-                    <div className="academic-phone academic-phone-back">
-                      <div className="academic-island" />
-                      <div className="academic-screen"
-                        style={{ backgroundImage: p.images?.[1] ? `url('${p.images[1]}')` : "none" }} />
-                      <div className="academic-btn-power" />
-                      <div className="academic-btn-vol" />
-                      <div className="academic-usbc" />
-                    </div>
-
-                    {/* iPhone depan — utama */}
-                    <div className="academic-phone academic-phone-front">
-                      <div className="academic-island" />
-                      <div className="academic-screen"
-                        style={{ backgroundImage: p.images?.[0] ? `url('${p.images[0]}')` : "none" }} />
-                      <div className="academic-btn-power" />
-                      <div className="academic-btn-vol" />
-                      <div className="academic-usbc" />
-                    </div>
-                  </div>
-
-                  {/* KANAN: info panel pink elegant */}
-                  <div className="academic-info">
-                    <p className="academic-eyebrow">Mobile App</p>
-                    <p className="academic-title">{p.title}</p>
-                    <span className="academic-badge">Flutter</span>
-                    <ul className="academic-features">
-                      {p.features && p.features.map((f) => (
-                        <li key={f}><span className="academic-check">✦</span>{f}</li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+              ) : p.slug === "academic-hub" ? (
+                /* Academic Hub: full showcase cover 16:9 tanpa crop */
+                <div className="project-img"
+                  style={{
+                    backgroundImage: `url('${p.image}')`,
+                    backgroundSize: "contain",
+                    backgroundColor: "#fdf4f5",
+                  }} />
 
               ) : p.slug === "santan-branding" ? (
                 /* Santan Ardafa — Branding: elegant pink mockup book */
