@@ -175,33 +175,8 @@ export default function Home() {
                   </div>
                 </div>
 
-              ) : idx === 1 ? (
-                /* Santan Ardafa: info kiri hijau sage, 2 screenshot kanan */
-                <div className="santan-body">
-                  <div className="santan-info">
-                    <p className="santan-title">{p.title}</p>
-                    <span className="santan-badge">Real-Client PBL</span>
-                    <ul className="santan-features">
-                      {p.features && p.features.map((f) => (
-                        <li key={f}><span className="santan-check">✓</span>{f}</li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="santan-tablet-wrap">
-                    <div className="santan-tablet">
-                      <div className="santan-tablet-bar"><span className="santan-cam" /></div>
-                      <div className="santan-screen"
-                        style={{ backgroundImage: p.images?.[0] ? `url('${p.images[0]}')` : "none" }} />
-                    </div>
-                    <div className="santan-mini-frame">
-                      <div className="santan-mini-screen"
-                        style={{ backgroundImage: p.images?.[1] ? `url('${p.images[1]}')` : "none" }} />
-                    </div>
-                  </div>
-                </div>
-
-              ) : p.slug === "veliluxe-beauty" ? (
-                /* Veliluxe Beauty: full showcase cover 16:9 tanpa crop */
+              ) : p.slug === "santan-ardafa" || p.slug === "veliluxe-beauty" ? (
+                /* Full showcase cover 16:9 tanpa crop */
                 <div className="project-img"
                   style={{
                     backgroundImage: `url('${p.image}')`,

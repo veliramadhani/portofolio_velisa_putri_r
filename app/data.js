@@ -53,14 +53,10 @@ export const projects = [
     role: "System Architect, Front-End Developer & Database Designer",
     demo: "https://github.com/veliramadhani/santan-ardafa-pos-inventory-system",
     tech: ["PHP", "MySQL", "CSS", "MVC"],
-    image: "/projects/santan-landing.jpg",
-    images: [
-      "/projects/santan-landing.jpg",
-      "/projects/santan-dashboard.jpg",
-      "/projects/santan-kasir.jpg",
-      "/projects/santan-inventory.jpg",
-    ],
-    gallery: ["/projects/santan-landing.jpg", "/projects/santan-dashboard.jpg", "/projects/santan-kasir.jpg", "/projects/santan-inventory.jpg"],
+    image: "/projects/santan-cover.jpg",
+    detailImage: "/projects/santan-detail.jpg",
+    images: ["/projects/santan-cover.jpg"],
+    gallery: [],
   },
 
   // ── 3. VELILUXE BEAUTY ───────────────────────────────────────────────────
