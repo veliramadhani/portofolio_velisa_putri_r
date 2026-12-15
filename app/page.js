@@ -141,41 +141,7 @@ export default function Home() {
                 <span className="arrow">↗</span>
               </div>
 
-              {idx === 0 ? (
-                /* PPDB SMK: MacBook putih Apple-style kiri, info kanan biru-ungu */
-                <div className="ppdb-body">
-                  {/* KIRI: bingkai MacBook CSS putih */}
-                  <div className="ppdb-mac-wrap">
-                    <div className="ppdb-mac">
-                      {/* Layar MacBook */}
-                      <div className="ppdb-mac-screen">
-                        <div className="ppdb-mac-cam-bar">
-                          <span className="ppdb-mac-cam" />
-                        </div>
-                        <div
-                          className="ppdb-mac-display"
-                          style={{ backgroundImage: p.images?.[0] ? `url('${p.images[0]}')` : "none" }}
-                        />
-                      </div>
-                      {/* Base / keyboard strip */}
-                      <div className="ppdb-mac-base">
-                        <span className="ppdb-mac-notch" />
-                      </div>
-                    </div>
-                  </div>
-                  {/* KANAN: info biru-ungu */}
-                  <div className="ppdb-info">
-                    <p className="ppdb-title">{p.title}</p>
-                    <span className="ppdb-badge">Group Project</span>
-                    <ul className="ppdb-features">
-                      {p.features && p.features.map((f) => (
-                        <li key={f}><span className="ppdb-check">✓</span>{f}</li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-
-              ) : p.slug === "santan-ardafa" || p.slug === "veliluxe-beauty" ? (
+              {p.slug === "ppdb-smk" || p.slug === "santan-ardafa" || p.slug === "veliluxe-beauty" ? (
                 /* Full showcase cover 16:9 tanpa crop */
                 <div className="project-img"
                   style={{

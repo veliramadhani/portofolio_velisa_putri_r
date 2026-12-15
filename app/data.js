@@ -21,14 +21,10 @@ export const projects = [
     role: "Database Designer & Front End Developer",
     demo: "https://github.com/veliramadhani/PPDB-SMK-Se-Kota-Padang-Vocational-School-Admission-System-",
     tech: ["PHP", "MySQL", "Bootstrap", "MVC"],
-    image: "/projects/ppdb-landing.jpg",
-    images: [
-      "/projects/ppdb-landing.jpg",
-      "/projects/ppdb-siswa.jpg",
-      "/projects/ppdb-superadmin.jpg",
-      "/projects/ppdb-admin.jpg",
-    ],
-    gallery: ["/projects/ppdb-landing.jpg", "/projects/ppdb-siswa.jpg", "/projects/ppdb-superadmin.jpg", "/projects/ppdb-admin.jpg"],
+    image: "/projects/ppdb-cover.jpg",
+    detailImage: "/projects/ppdb-detail.jpg",
+    images: ["/projects/ppdb-cover.jpg"],
+    gallery: [],
   },
 
   // ── 2. SANTAN ARDAFA ─────────────────────────────────────────────────────
